@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LawerTec - Demo</title>
+
+    <script
+      src="https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js"
+      defer
+      async
+    ></script>
+  </head>
+
+  <body>
+    <h1>LawerTec (Demo)</h1>
+    <p>Abre el widget abajo a la derecha para hablar con el asistente.</p>
+
+    <script>
+      window.addEventListener('load', () => {
+        window.vapiSDK.run({
+          apiKey: "a4efabeb-e453-421d-ab38-f608bb3dbd64",
+          assistant: "fc5abc66-3f79-4245-8d31-da64c985e3c2",
+          config: {
+            position: "bottom-right"
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
